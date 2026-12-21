@@ -1,0 +1,5 @@
+horizon,publication_lag,train_rows,train_target_max,test_rows_before_pairing,test_rows,test_countries,test_origin_min,test_origin_max,test_target_min,test_target_max
+1,0,3743,2018,1029,1029,209,2019,2023,2020,2024
+1,1,3534,2018,1029,1029,209,2019,2023,2020,2024
+3,0,3325,2018,611,611,209,2019,2021,2022,2024
+3,1,3116,2018,611,611,209,2019,2021,2022,2024

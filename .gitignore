@@ -1,0 +1,19 @@
+# Local environment and private files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+data/local/
+local-data/
+*.zip
+# Never commit a full dataset by accident
+01_master_panel_technology_v2.csv
+02_ember_technology_long.csv
+03_forecasting_dataset_1y_v2.csv
+04_forecasting_dataset_3y_v2.csv
+09_data_audit.xlsx

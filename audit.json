@@ -1,0 +1,32 @@
+{
+  "panel_rows": 5192,
+  "countries": 209,
+  "year_min": 2000,
+  "year_max": 2024,
+  "valid_generation_rows": 5190,
+  "technology_rows": 15273,
+  "duplicate_country_year_keys": 0,
+  "duplicate_technology_keys": 0,
+  "supervised": {
+    "1": {
+      "rows": 4981,
+      "countries": 209,
+      "labels_reconstructed": true
+    },
+    "3": {
+      "rows": 4563,
+      "countries": 209,
+      "labels_reconstructed": true
+    }
+  },
+  "input_sha256": {
+    "01_master_panel_technology_v2.csv": "f1125d40604a779efaa89bc2d248e734ca72ae8099092f3767591a75e17c86d5",
+    "02_ember_technology_long.csv": "a80b564ddd26c70dd3c45c94cc70e6690995efbe8f5272a16802a387e437030e",
+    "03_forecasting_dataset_1y_v2.csv": "a0494212b90602d5854856eea95db1171179229d10c6c2b3f124ad3f0e8138f5",
+    "04_forecasting_dataset_3y_v2.csv": "9ea7d6f37fd3ffa7a17f0211b0b11cb2af7b6aa3abc165d0b80751b463c82403",
+    "05_variable_coverage.csv": "db8b4ff0f1b65b3b12d3537cc98b0699af2e740b5bbfc12ee62a92600a2d0482",
+    "06_annual_coverage.csv": "e6dc5e366a1ff320fded74ae48d17c064fd659416405b9d1f2d493dde7c3c578",
+    "07_data_audit.csv": "6b67b3e29700d78873b2a87752fc2483c14ed37f9a0c7a8a50ad0483045512d8",
+    "08_data_dictionary.csv": "3b9b07fb9f1b23e5d40a1face1bb121c2da3f9723b1dc0874f1c588b3f4a65c9"
+  }
+}
